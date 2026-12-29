@@ -1,0 +1,37 @@
+{
+  "name": "daily-link-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:api": "node --env-file-if-exists=.env server/index.js --dev",
+    "dev:web": "vite",
+    "demo": "node scripts/dev.mjs --demo",
+    "build": "vite build",
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "user": "node --env-file-if-exists=.env server/user.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "cheerio": "^1.1.2",
+    "cors": "^2.8.6",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0",
+    "ipaddr.js": "^2.2.0",
+    "lucide-react": "^0.468.0",
+    "nodemailer": "^10.6.6",
+    "pg": "^8.23.1",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "vite": "^7.1.2"
+  }
+}
